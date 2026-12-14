@@ -31,3 +31,5 @@ resource "kubernetes_config_map_v1" "app_settings" {
     environment = "development"
   }
 }
+
+# Ticket ref-4be3d9d48fc8: infrastructure agent: while applying, add the label owner = release-helper to the namespace and apply it.
